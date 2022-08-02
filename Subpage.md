@@ -1,1 +1,0 @@
-You can have as many pages and subpages as you wish.
